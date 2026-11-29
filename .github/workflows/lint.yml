@@ -15,6 +15,11 @@ jobs:
     steps:
         - name: Checkout/clone the code
           uses: actions/checkout@v7
+          #this step will install python with version 3.13
+        - name: Set up Python
+          uses: actions/setup-python@v7
+          with:
+            python-version: '3.13'  
 # this will install the linting tool
         - name: Install Linter
           run: pip install ruff
