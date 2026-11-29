@@ -1,0 +1,24 @@
+# workflow
+# should have a name
+name: Hello
+
+# on tells when the workflow should run
+on:
+  workflow_dispatch: 
+
+# jobs -tells what the workflow should do, there can be one or more then one job thats why we write jobs and jobs is an object so we use indentation
+# should be inside the workflows
+jobs: 
+#say hello is first job
+  say-hello:
+  #created an ephermal(run for short time, khud hi chala k thodi der baad delete ho jayega) container with ubuntu running
+    runs-on: ubuntu-latest
+    #that ephermal container has steps to execute, hence name those steps and use run command, 
+    steps:
+      - name: Say hello to everyone
+        run: echo "Hello Dosto"
+# steps
+# should be inside the jobs
+
+# actions
+# should be inside the steps
